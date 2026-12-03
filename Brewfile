@@ -1,4 +1,4 @@
-brew "aws-sam-cli"
+brew "actionlint"
 brew "awscli"
 brew "direnv"
 brew "flyctl"
