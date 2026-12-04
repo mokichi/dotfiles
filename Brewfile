@@ -40,7 +40,6 @@ cask "smoothcsv"
 cask "stablyai/orca/orca"
 cask "tableplus"
 cask "the-unarchiver"
-cask "visual-studio-code"
 cask "zoom"
 
 mas "CalcBar", id: 1494615606
