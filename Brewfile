@@ -24,7 +24,6 @@ brew "songmu/tap/ecschedule"
 
 cask "1password/tap/1password-cli"
 cask "appcleaner"
-cask "claude"
 cask "claude-code"
 cask "clipy"
 cask "cloudflare-warp"
